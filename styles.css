@@ -1,0 +1,11 @@
+/* Styles used to forcefully hide any element the content script marks. */
+[data-df-hidden] {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  width: 0 !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+}

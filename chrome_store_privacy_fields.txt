@@ -1,0 +1,32 @@
+Chrome Web Store — Privacy practices / Data safety fields
+
+Below are ready-to-paste text blocks for the Chrome Web Store Developer Dashboard Privacy practices (Data safety) tab.
+Paste the relevant block into each field when editing your item.
+
+--- Host permission justification ---
+This extension requires access to Pinterest pages (https://*.pinterest.com/*) so it can identify and hide the site's main feed or recommendation grid elements at the page level. The extension only inspects DOM elements on Pinterest pages to remove or hide the feed/grid for a distraction-free browsing experience. No data is collected, stored externally, or sent to any server.
+
+--- Remote code justification ---
+This extension does NOT download or execute remote code. All JavaScript is packaged in the extension and runs locally in the browser. No external scripts are fetched and no dynamically executed code is used.
+
+--- Storage justification ---
+The extension uses Chrome's storage (chrome.storage.sync) only to save a local user preference: whether feed-hiding or pin-focus mode is enabled. This setting is stored for user convenience and is not shared with any third-party service. No personal data or browsing history is stored or transmitted.
+
+--- Single-purpose description ---
+Single-purpose: Remove/hide the Pinterest main feed and optionally show a focused pin view to reduce distraction while browsing Pinterest.
+
+--- Developer Program Policies certification (suggested language for a free-text field) ---
+I certify that this extension's data collection and usage complies with Chrome Web Store Developer Program Policies and applicable privacy laws. The extension only stores a local user preference and does not transmit personal data externally.
+
+--- Contact email (instruction) ---
+Provide a contact email on the Account tab (Developer Dashboard > Account). Use a valid address you can access (example: yourname+extensions@gmail.com). After adding it, check your email and click the verification link Google sends. The item cannot be published until the contact email is verified.
+
+--- Privacy policy URL (recommended) ---
+If requested, provide a URL to a privacy policy. A simple policy is included in this workspace as `privacy_policy.html`. Host this file (for example with GitHub Pages) and provide the hosted URL in the listing when asked.
+
+--- Notes and checklist ---
+- Upload your ZIP package first (Developer Dashboard > Add new item). Some data/privacy fields only appear after an item exists.
+- Paste the Host/Remote/Storage/Single-purpose text above in the Privacy practices / Data safety tab.
+- Check the certification checkbox and save.
+- Add and verify your contact email on the Account tab; then publish.
+- If the review team requests screenshots that show why host permissions are needed, provide clear screenshots demonstrating the popup and the hidden feed on a Pinterest page.

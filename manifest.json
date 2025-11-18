@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Distraction Free Pinterest (mx)",
+  "version": "1.0.0",
+  "description": "Hides the main feed on Pinterest (mx and main domains) for a distraction-free experience.",
+  "host_permissions": [
+    "https://*.pinterest.com/*"
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_title": "Distraction Free Pinterest",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.pinterest.com/*"],
+      "js": ["content_script.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
